@@ -12,6 +12,6 @@
 ## - :file_folder: semana 1: Creación del repositorio
 ## - :computer: semana 2: Generación de primer script
 ## - :bar_chart: semana 3: Revisión de conjunto de datos
-## - :chart_whit_upwards_trend: semana 4 y 5: Script de correlación
+## - :chart_with_upwards_trend: semana 4 y 5: Script de correlación
 ## - :calendar: semana 6: No hubo clase
 ## - :abacus: semana 7 y 8: Prueba de tukey y anova  

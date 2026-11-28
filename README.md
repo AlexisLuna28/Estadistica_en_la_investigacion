@@ -1,13 +1,19 @@
-# Estadistica_en_la_investigacion
+# :computer: Estadistica_en_la_investigacion
 Curso de Doctorado en el semestre agosto 2026.
 ---
 
 ## Objetivos del curso
---
-
-+ Aplicar los métodos estadísticos para el análisis de datos:
+- Aplicar los métodos estadísticos para el análisis de datos:
 - Forestales
 - Ambientales
 - Laboratorios
 
-## Elementos de aprendizaje
+# Contenido del curso (8 semanas )
+semana 1
+semana 2
+semana 3
+semana 4
+semana 5
+semana 6
+semana 7
+semana 8

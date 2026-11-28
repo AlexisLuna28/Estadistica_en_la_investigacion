@@ -8,12 +8,10 @@
 ### - :deciduous_tree: Ambientales
 ### - :test_tube: Laboratorios
 
-# Contenido del curso (8 semanas )
-semana 1
-semana 2 
-semana 3
-semana 4
-semana 5
-semana 6
-semana 7
-semana 8
+# :calendar: Contenido del curso (8 semanas )
+## :file_folder: semana 1: Creación del repositorio
+## :computer: semana 2: Generación de primer script
+## :bar_chart: semana 3: Revisión de conjunto de datos
+## :chart_whit_upwards_trend: semana 4 y 5: Script de correlación
+## :calendar: semana 6: No hubo clase
+## :abacus: semana 7 y 8: Prueba de tukey y anova 

@@ -4,7 +4,7 @@
 
 ## :dart: Objetivos del curso
 ### - Aplicar los métodos estadísticos para el análisis de datos:
-### :evergreen_tree: Forestales
+### - :evergreen_tree: Forestales
 ### - :deciduous_tree: Ambientales
 ### - :test_tube: Laboratorios
 

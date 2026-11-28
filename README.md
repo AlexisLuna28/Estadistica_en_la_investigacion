@@ -2,11 +2,11 @@
 ## :book: Curso de Doctorado en el semestre agosto 2026.
 ---
 
-## Objetivos del curso
+## :dart: Objetivos del curso
 - Aplicar los métodos estadísticos para el análisis de datos:
-- Forestales
-- Ambientales
-- Laboratorios
+- :evergreen_tree: Forestales
+- :deciduous_tree: Ambientales
+- :test_tube: Laboratorios
 
 # Contenido del curso (8 semanas )
 semana 1

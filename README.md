@@ -6,7 +6,7 @@ Este repositorio tiene como finalidad organizar y documentar las actividades
 realizadas durante e curso de Estadistica en le Investigacion.
 En él se incluyen scripts desarrollados en R, conjuntos de datos, tareas y 
 laboratorios.
-
+---
 Su utilidad consiste en mantener un registro ordenado de los procedimientos 
 estadisticos aplicados, facilitar la consulta de los materiales y dar 
 seguimiento al aprendizaje mediante el uso de GitHub como herramienta de

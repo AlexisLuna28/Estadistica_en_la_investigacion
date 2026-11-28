@@ -1,5 +1,5 @@
 # :computer: Estadistica_en_la_investigacion
-:book: Curso de Doctorado en el semestre agosto 2026.
+## :book: Curso de Doctorado en el semestre agosto 2026.
 ---
 
 ## Objetivos del curso

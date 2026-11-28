@@ -10,7 +10,7 @@
 
 # Contenido del curso (8 semanas )
 semana 1
-semana 2
+semana 2 
 semana 3
 semana 4
 semana 5

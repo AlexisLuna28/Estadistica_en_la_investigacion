@@ -27,11 +27,13 @@ procedimientos básicos para el análisis de datos.
 ## - :bar_chart: semana 3: Revisión de conjunto de datos
 Se revisó y exploró el conjunto de datos que se utilizaría en los ejercicios 
 estadísticos, identificando su estructura y las variables disponibles.
-## - :chart_with_upwards_trend: semana 4 y 5: Script de correlación
+## - :calendar: semana 4: No hubo clase
+No se realizó clase durante esta semana.
+## - :chart_with_upwards_trend: semanas 5 y 6: Script de correlación
 Se desarrolló un script en R para realizar análisis de correlación, con el 
 propósito de explorar las relaciones entre variables del conjunto de datos.
-## - :calendar: semana 6: No hubo clase
+## - :calendar: semana 7: No hubo clase
 No se realizó clase durante esta semana.
-## - :abacus: semana 7 y 8: Prueba de tukey y anova 
+## - :abacus: semana 8: Prueba de tukey y anova 
 Se trabajó con el análisis de varianza (ANOVA) y la prueba de comparación 
 de medias de Tukey, utilizando R para evaluar diferencias entre tratamientos.

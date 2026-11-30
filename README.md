@@ -37,3 +37,5 @@ No se realizó clase durante esta semana.
 ## - :abacus: semana 8: Prueba de tukey y anova 
 Se trabajó con el análisis de varianza (ANOVA) y la prueba de comparación 
 de medias de Tukey, utilizando R para evaluar diferencias entre tratamientos.
+
+![Gráfica de comentarios](imagenes de contribucion al repositorio/AlexisLuna28_Commits.PNG)

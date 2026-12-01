@@ -19,11 +19,11 @@ almacenamiento y contro de versiones.
 
 # - :calendar: Contenido del curso (8 semanas )
 ## - :file_folder: semana 1: Creación del repositorio
-Se creó el repositorio en GitHub para organizar y almacenar los archivos y 
-actividades desarrollados durante el curso
+Se creó el repositorio en GitHub para organizar, almacenar y dar seguimiento
+las actividades y archivos desarrollados durante el curso.
 ## - :computer: semana 2: Generación de primer script
-Se elaboró el primer script en R, iniciando el trabajo con instrucciones y 
-procedimientos básicos para el análisis de datos.
+Se elaboró el primer script en R, mediante el uo de instrucciones básicas 
+para familiarizarse con el entorno de programación y el manejo de datos.
 ## - :bar_chart: semana 3: Revisión de conjunto de datos
 Se revisó y exploró el conjunto de datos que se utilizaría en los ejercicios 
 estadísticos, identificando su estructura y las variables disponibles.
@@ -35,7 +35,6 @@ propósito de explorar las relaciones entre variables del conjunto de datos.
 ## - :calendar: semana 7: No hubo clase
 No se realizó clase durante esta semana.
 ## - :abacus: semana 8: Prueba de tukey y anova 
-Se trabajó con el análisis de varianza (ANOVA) y la prueba de comparación 
-de medias de Tukey, utilizando R para evaluar diferencias entre tratamientos.
-
-![Gráfica de comentarios](imagenes_contribucion/AlexisLuna28_Commits.PNG)
+Se aplicaron procedimientos de análisis de varianza (ANOVA) y la prueba de 
+comparación múltiple de Tukey en R, con el propósito de evaluar diferencias 
+estadísticas entre tratamientos.

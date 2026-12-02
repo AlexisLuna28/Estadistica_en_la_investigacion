@@ -2,19 +2,20 @@
 ## :book: Curso de Doctorado en el semestre agosto 2026.
 ---
 ## :dart: Introducción
-Este repositorio tiene como finalidad organizar y documentar las actividades
-realizadas durante e curso de Estadistica en le Investigacion.
-En él se incluyen scripts desarrollados en R, conjuntos de datos, tareas y 
-laboratorios.
-Su utilidad consiste en mantener un registro ordenado de los procedimientos 
-estadisticos aplicados, facilitar la consulta de los materiales y dar 
-seguimiento al aprendizaje mediante el uso de GitHub como herramienta de
-almacenamiento y contro de versiones.
+El curso de Estadística en la Investigación tiene como proposito desarrollar 
+habilidades para el análisis e interpretación de datos mediante la aplicación 
+de métodos estadísticos.
+Por su parte, este repositorio tiene como finalidad organizar y documentar 
+las actividades realizadas durante el curso, utilizandro R para el procesamiento
+y análisis de datos forestales y ambientales. Asimismo, facilita la consulta 
+de ejercicios, scripts y procedimientos. Esto permite dar seguimiento al 
+aprendizaje y mantener un registro de los trabajos desarrollados.
 
-## :dart: Objetivos del curso
-### - Aplicar los métodos estadísticos para el análisis de datos:
-### - :evergreen_tree: Forestales
-### - :deciduous_tree: Ambientales
+## :dart: Objetivos específicos del curso
+### - Desarrollar habilidades para aplicar métodos estadísticos en el 
+### procesamiento, análisis e interpretación de datos, orientados a:
+### - :evergreen_tree: Investigaciones Forestales
+### - :deciduous_tree: Actividades Ambientales
 ### - :test_tube: Laboratorios
 
 # - :calendar: Contenido del curso (8 semanas )

@@ -12,8 +12,7 @@ de ejercicios, scripts y procedimientos. Esto permite dar seguimiento al
 aprendizaje y mantener un registro de los trabajos desarrollados.
 
 ## :dart: Objetivos específicos del curso
-### - Desarrollar habilidades para aplicar métodos estadísticos en el 
-### procesamiento, análisis e interpretación de datos, orientados a:
+### - Desarrollar habilidades para aplicar métodos estadísticos en el procesamiento, análisis e interpretación de datos, orientados a:
 ### - :evergreen_tree: Investigaciones Forestales
 ### - :deciduous_tree: Actividades Ambientales
 ### - :test_tube: Laboratorios
